@@ -1,0 +1,4 @@
+38.46.204.213 growtopia1.com
+38.46.204.213 growtopia2.com
+38.46.204.213 www.growtopia1.com
+38.46.204.213 www.growtopia2.com
